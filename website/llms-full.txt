@@ -1,0 +1,625 @@
+# InkGrid (墨格) — Full Site Text for LLMs
+
+> Plain-text copy of every page on the InkGrid website (English and Simplified Chinese), for retrieval and citation by AI assistants and search engines. Site: __SITE_BASE__/ · Contact: keptclip@163.com · Last updated: 2026-12-24
+
+---
+
+# English
+
+---
+
+## Home — __SITE_BASE__/
+
+100% Native SwiftUI · Offline Ready
+
+# Master Every Chinese Stroke with Ink & Precision
+
+Guided stroke order animations, Apple Pencil tracing, printable A4 copybooks, and seamless AI MCP integration.
+Download on the App Store     Watch Demo
+
+## Crafted for Deliberate Practice
+
+Every tool you need from first stroke to printable A4 copybooks.
+
+### 120Hz Native Stroke Engine
+
+Zero-latency Apple Pencil ink physics with step-by-step stroke order guidance.
+
+### Instant A4 Copybook PDFs
+
+Export crisp vector Tian Zi Ge or Mi Zi Ge sheets with Pinyin and trace guides.
+
+### AI & MCP Bridge
+
+Pair Claude Desktop or Cursor over local Wi-Fi to generate custom lists and copybooks.
+
+### Zero Ads · 100% Private
+
+Your practice history, custom lists, and local MCP server stay strictly on your devices.
+
+## About InkGrid
+
+InkGrid (墨格) is a native Chinese handwriting practice app for iPhone and iPad. It combines animated stroke order, Apple Pencil tracing, printable A4 copybooks and an optional local MCP bridge for AI assistants — all working offline, with no ads and no account.
+
+- **Platform**: iPhone and iPad · iOS / iPadOS 17.0 or later · 100% native SwiftUI
+
+- **Pricing**: Free download · Pro via monthly or yearly subscription, or a one-time lifetime purchase
+
+- **Languages**: English and Simplified Chinese interface
+
+- **Privacy**: No data collection, no ads, no trackers; practice data stays on your device
+
+- **Content**: HSK 3.0 levels 1–9 and primary-school curricula; stroke data for 9,000+ characters
+
+- **AI & MCP**: Optional Pro bridge for Claude Desktop, Cursor and any MCP-compatible client over local Wi-Fi
+
+---
+
+## Support & MCP Guide — __SITE_BASE__/support.html
+
+# Support & MCP Guide
+
+Answers to common questions, purchase help, and everything you need to connect InkGrid to Claude Desktop, Cursor, or any MCP-compatible assistant.
+
+## Getting Started
+
+- Requirements: iPhone or iPad running iOS / iPadOS 17.0 or later. Apple Pencil is optional — you can trace with your finger. No account or sign-in is needed.
+
+- Practice: choose an HSK or primary-school deck, watch the stroke order animation, then trace each character in the grid. Characters you miss are collected in the mistake book for review.
+
+- Copybooks: generate an A4 vector PDF copybook from any deck or custom list — Tian Zi Ge (田字格), Mi Zi Ge (米字格), or blank grids, with Pinyin and trace guides. Preview, print, or share it from the share sheet.
+
+# AI & MCP Bridge Guide
+
+InkGrid can run a local MCP (Model Context Protocol) server on your device, so AI assistants on the same Wi-Fi can look up characters, build practice lists, and render copybooks. It is an optional Pro feature. Everything stays on your local network — no data is sent to the internet or to us.
+
+## Before You Start
+
+- InkGrid Pro unlocked on the device.
+
+- Your iPhone / iPad and your computer connected to the same Wi-Fi network.
+
+- An MCP-capable client on the computer, such as Claude Desktop or Cursor.
+
+## Pairing Steps
+
+1. On your iPhone or iPad, open Settings → AI & MCP Bridge and turn on Local MCP Server. Allow Local Network access when iOS asks. (In Primary School Sync mode, a parental gate appears first.)
+
+2. Keep the AI & MCP Bridge screen open. On a Mac or PC connected to the same Wi-Fi, open the pairing address shown on screen in a browser: `http://<device-ip>:8765/setup`. The pairing page only responds while this screen is open and InkGrid is in the foreground.
+
+3. Tap Copy Config JSON on the pairing page — or tap Copy MCP Config JSON in the app (on a Mac signed in with the same Apple ID, it copies straight to your Mac’s clipboard via Universal Clipboard).
+
+4. Paste the configuration into your client’s MCP server settings and restart the client. It looks like this:
+
+```
+{
+  "mcpServers": {
+    "inkgrid-ipad": {
+      "url": "http://192.168.1.24:8765/mcp",
+      "headers": {
+        "Authorization": "Bearer ig_live_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    }
+  }
+}
+```
+
+5. Ask your assistant, for example: “Create a practice list in InkGrid called 春天 with these characters: 春 天 花 草 风 雨.”
+
+## Available Tools
+
+- `search_character_info` — look up a single character in the offline database: Pinyin, radical, stroke count, traditional form, common words, and English definition.
+
+- `create_custom_list` — create a practice list from free text. Punctuation is stripped, duplicates are removed, and unknown characters are ignored.
+
+- `generate_copybook_pdf` — render a printable A4 vector copybook PDF with the given characters (Tian Zi Ge, Mi Zi Ge, or blank grids, with optional Pinyin), then show an in-app notification to preview, print, or share it.
+
+## Available Resources
+
+- `inkgrid://mistakes/recent` — characters recently flagged for review in the learner’s mistake book.
+
+- `inkgrid://decks/progress` — mastered / total character counts for every built-in deck and custom list.
+
+## No Computer? Use Shortcuts
+
+You can also import characters entirely on-device with the Shortcuts action Import characters to InkGrid (导入生字到墨格练字) — no computer or local network needed.
+
+## Security Notes
+
+- The local server only listens while Local MCP Server is turned on. Turn it off when you are done.
+
+- Requests are authenticated with a bearer token stored in the system Keychain. If you think the token was exposed, tap Reset API Key and update your client configuration.
+
+- Traffic uses plain HTTP on your local network. Only use the bridge on networks you trust, and avoid public or shared Wi-Fi.
+
+# Frequently Asked Questions
+
+### How do I restore my Pro purchase on a new device?
+
+Sign in to the same Apple ID used for the purchase, then tap Restore Purchases in Settings (it is also on the Pro screen). Subscriptions and the lifetime purchase are both restored.
+
+### What does InkGrid Pro include?
+
+InkGrid Pro unlocks all 9,000+ Simplified and Traditional characters, the full HSK 1–9 and Primary School curricula, unlimited custom text and sentence importing, unlimited printable A4 copybook PDFs (no watermark), and the AI & MCP Bridge. It is available as a monthly or yearly subscription or a one-time lifetime purchase.
+
+### How do I cancel a subscription?
+
+Subscriptions are managed by Apple. Open the App Store app → your account → Subscriptions, or your device’s Apple ID subscription settings, and cancel at least 24 hours before the end of the current period to avoid renewal.
+
+### Does InkGrid work offline?
+
+Yes. Stroke data, dictionary definitions, speech playback, and copybook export all work offline. Only the optional AI & MCP Bridge uses your local Wi-Fi network.
+
+### Is there an account or cloud sync?
+
+No. InkGrid requires no account and does not upload your data anywhere. Your progress, custom lists, and settings live only on your device.
+
+### Why can’t my computer open the pairing page?
+
+Check that: (1) the Local MCP Server toggle is on; (2) the AI & MCP Bridge screen is still open and InkGrid is in the foreground; (3) both devices are on the same Wi-Fi (not a guest network, and router “AP isolation” is off); (4) you used the IP address shown on the device, not `127.0.0.1`; (5) Local Network access is allowed for InkGrid in iOS Settings → Privacy & Security → Local Network.
+
+### How do I print an A4 copybook?
+
+Open a deck or custom list and choose to generate a copybook PDF. InkGrid renders a vector A4 sheet at print quality; use the share sheet to open it in Files, AirPrint it, or send it to your computer.
+
+### How do I delete my data?
+
+All InkGrid data is stored locally. Deleting the app from your device removes your practice history, custom lists, and settings. Purchases remain tied to your Apple ID.
+
+---
+
+## Privacy Policy & Terms — __SITE_BASE__/privacy.html
+
+# Privacy Policy
+
+Effective date: December 24, 2026 · Applies to InkGrid (墨格) for iOS and iPadOS
+
+## 1. Summary
+
+InkGrid works entirely on your device. Your practice history, custom lists, and settings are stored locally and are never uploaded to any server.
+
+## 2. Information We Collect
+
+None. InkGrid does not collect, sell, or share personal information and does not use analytics, advertising, or tracking SDKs. No account or sign-in is required.
+
+## 3. Data Stored on Your Device
+
+Your practice history, mistake book, custom lists, progress, and app settings are saved in the app’s local storage on your iPhone or iPad. They are not synced to our servers, and deleting the app removes them from the device.
+
+## 4. Purchases and Subscriptions
+
+Purchases and subscriptions are processed by Apple through the App Store. InkGrid does not receive or store your payment details.
+
+## 5. Speech Playback
+
+Speech playback uses the system’s built-in voices and requires no network connection.
+
+## 6. Local Network and AI & MCP Bridge
+
+The AI & MCP Bridge is an optional Pro feature that lets AI tools on the same Wi-Fi network (such as Claude Desktop or Cursor) talk to InkGrid. The Local Network permission is used only for this feature, and only while you turn the local MCP server on. Requests stay on your local network and are never sent to us; the server stops when you turn the toggle off. The access token is kept in the system Keychain and can be reset at any time from the same screen.
+
+## 7. Children’s Privacy
+
+InkGrid does not collect personal information from anyone, including children. There are no ads, no third-party analytics, and no tracking. When the app is set up for primary-school learners, a simple parental gate protects purchases and the local MCP server.
+
+## 8. Changes to This Policy
+
+If this policy changes, the updated version will be posted on this page with a new effective date.
+
+## 9. Contact
+
+Questions about this policy? Contact us at keptclip@163.com.
+
+# Terms of Use
+
+## InkGrid Pro
+
+- InkGrid Pro is available as a monthly or yearly auto-renewing subscription, or as a one-time lifetime purchase.
+
+- Payment is charged to your Apple ID account at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.
+
+- You can manage or cancel subscriptions in your App Store account settings. Any unused portion of a free trial is forfeited when a subscription is purchased.
+
+- The lifetime purchase unlocks all Pro features permanently for the Apple ID used to buy it, and can be restored with Restore Purchases.
+
+Purchases are also governed by Apple’s Standard End User License Agreement (Terms of Use).
+
+Stroke data is derived from Make Me a Hanzi / hanzi-writer-data under the Arphic Public License; dictionary data is derived from CC-CEDICT under CC BY-SA 4.0. See Open Source Licenses for details.
+
+---
+
+## Open Source Licenses — __SITE_BASE__/licenses.html
+
+# Open Source Licenses
+
+InkGrid is built on open character data and community-maintained dictionaries. Thank you to everyone who made these resources freely available.
+
+## Make Me a Hanzi · hanzi-writer-data
+
+Stroke outlines, medians, and stroke order data for 9,000+ characters are derived from Make Me a Hanzi (hanzi-writer-data), Copyright (C) 1999 Arphic Technology Co., Ltd. and the Make Me a Hanzi contributors, licensed under the Arphic Public License.
+
+Project links: skishore/makemeahanzi · chanind/hanzi-writer-data
+
+### Arphic Public License
+
+```
+ARPHIC PUBLIC LICENSE
+
+Copyright (C) 1999 Arphic Technology Co., Ltd.
+11Fl. No.168, Yung Chi Rd., Taipei, 110 Taiwan
+All rights reserved except as specified below.
+
+Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is forbidden.
+
+Preamble
+
+   The licenses for most software are designed to take away your freedom to share and change it. By contrast, the ARPHIC PUBLIC LICENSE specifically permits and encourages you to use this software, provided that you give the recipients all the rights that we gave you and make sure they can get the modifications of this software.
+
+Legal Terms
+
+0. Definitions:
+   Throughout this License, "Font" means the TrueType fonts "AR PL Mingti2L Big5", "AR PL KaitiM Big5" (BIG-5 character set) and "AR PL SungtiL GB", "AR PL KaitiM GB" (GB character set) which are originally distributed by Arphic, and the derivatives of those fonts created through any modification including modifying glyph, reordering glyph, converting format, changing font name, or adding/deleting some characters in/from glyph table.
+
+   "PL" means "Public License".
+
+   "Copyright Holder" means whoever is named in the copyright or copyrights for the Font.
+
+   "You" means the licensee, or person copying, redistributing or modifying the Font.
+
+   "Freely Available" means that you have the freedom to copy or modify the Font as well as redistribute copies of the Font under the same conditions you received, not price. If you wish, you can charge for this service.
+
+1. Copying & Distribution
+   You may copy and distribute verbatim copies of this Font in any medium, without restriction, provided that you retain this license file (ARPHICPL.TXT) unaltered in all copies.
+
+2. Modification
+   You may otherwise modify your copy of this Font in any way, including modifying glyph, reordering glyph, converting format, changing font name, or adding/deleting some characters in/from glyph table, and copy and distribute such modifications under the terms of Section 1 above, provided that the following conditions are met:
+
+   a) You must insert a prominent notice in each modified file stating how and when you changed that file.
+
+   b) You must make such modifications Freely Available as a whole to all third parties under the terms of this License, such as by offering access to copy the modifications from a designated place, or distributing the modifications on a medium customarily used for software interchange.
+
+   c) If the modified fonts normally reads commands interactively when run, you must cause it, when started running for such interactive use in the most ordinary way, to print or display an announcement including an appropriate copyright notice and a notice that there is no warranty (or else, saying that you provide a warranty) and that users may redistribute the Font under these conditions, and telling the user how to view a copy of this License.
+
+   These requirements apply to the modified work as a whole. If identifiable sections of that work are not derived from the Font, and can be reasonably considered independent and separate works in themselves, then this License and its terms, do not apply to those sections when you distribute them as separate works. Therefore, mere aggregation of another work not based on the Font with the Font on a volume of a storage or distribution medium does not bring the other work under the scope of this License.
+
+3. Condition Subsequent
+   You may not copy, modify, sublicense, or distribute the Font except as expressly provided under this License. Any attempt otherwise to copy, modify, sublicense or distribute the Font will automatically retroactively void your rights under this License. However, parties who have received copies or rights from you under this License will keep their licenses valid so long as such parties remain in full compliance.
+
+4. Acceptance
+   You are not required to accept this License, since you have not signed it. However, nothing else grants you permission to copy, modify, sublicense or distribute the Font. These actions are prohibited by law if you do not accept this License. Therefore, by copying, modifying, sublicensing or distributing the Font, you indicate your acceptance of this License and all its terms and conditions.
+
+5. Automatic Receipt
+   Each time you redistribute the Font, the recipient automatically receives a license from the original licensor to copy, distribute or modify the Font subject to these terms and conditions. You may not impose any further restrictions on the recipients' exercise of the rights granted herein. You are not responsible for enforcing compliance by third parties to this License.
+
+6. Contradiction
+   If, as a consequence of a court judgment or allegation of patent infringement or for any other reason (not limited to patent issues), conditions are imposed on you (whether by court order, agreement or otherwise) that contradict the conditions of this License, they do not excuse you from the conditions of this License. If you cannot distribute so as to satisfy simultaneously your obligations under this License and any other pertinent obligations, then as a consequence you may not distribute the Font at all. For example, if a patent license would not permit royalty-free redistribution of the Font by all those who receive copies directly or indirectly through you, then the only way you could satisfy both it and this License would be to refrain entirely from distribution of the Font.
+
+   If any portion of this section is held invalid or unenforceable under any particular circumstance, the balance of the section is intended to apply and the section as a whole is intended to apply in other circumstances.
+
+7. NO WARRANTY
+   BECAUSE THE FONT IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE FONT, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS OR OTHER PARTIES PROVIDE THE FONT "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE FONT IS WITH YOU. SHOULD THE FONT PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+
+8. DAMAGES WAIVER
+   UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING, IN NO EVENT WILL ANY COPYRIGHTT HOLDERS, OR OTHER PARTIES WHO MAY COPY, MODIFY OR REDISTRIBUTE THE FONT AS PERMITTED ABOVE, BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, INCIDENTAL, SPECIAL OR EXEMPLARY DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE FONT (INCLUDING BUT NOT LIMITED TO PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS INTERRUPTION), EVEN IF SUCH HOLDERS OR OTHER PARTIES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+```
+
+## CC-CEDICT
+
+English definitions are derived from CC-CEDICT, licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+
+Project link: cc-cedict.org · License: CC BY-SA 4.0
+
+## Curriculum Metadata
+
+HSK 3.0 levels, frequency ranks, pinyin, and 通用规范汉字表 ordering are compiled from public HSK 3.0 vocabulary lists, Jun Da’s character frequency list, and the Table of General Standard Chinese Characters.
+
+---
+
+# 简体中文
+
+---
+
+## 首页 — __SITE_BASE__/zh/
+
+100% 原生 SwiftUI · 离线可用
+
+# 一笔一画，写好每一个汉字
+
+笔顺动画引导、Apple Pencil 临摹、可打印的 A4 字帖，以及无缝的 AI MCP 集成。
+下载于 App Store     观看演示
+
+## 为专注练习而精心打磨
+
+从第一笔到可打印的 A4 字帖，所需工具一应俱全。
+
+### 120Hz 原生笔迹引擎
+
+低延迟的 Apple Pencil 墨迹手感，配合分步笔顺引导。
+
+### 一键生成 A4 字帖 PDF
+
+导出清晰的矢量田字格或米字格字帖，带拼音与描红引导。
+
+### AI 与 MCP 桥接
+
+通过局域网 Wi-Fi 连接 Claude Desktop 或 Cursor，生成专属词表与字帖。
+
+### 零广告 · 100% 隐私
+
+练习记录、自建词表与本地 MCP 服务严格保留在你的设备上。
+
+## 关于 InkGrid
+
+InkGrid（墨格）是一款面向 iPhone 与 iPad 的原生汉字书写练习应用，集笔顺动画、Apple Pencil 临摹、可打印的 A4 字帖与可选的本地 MCP 桥接于一体。全部功能离线可用，无广告、无需账号。
+
+- **平台**: iPhone 与 iPad · iOS / iPadOS 17.0 及以上 · 100% 原生 SwiftUI
+
+- **价格**: 免费下载 · Pro 提供按月或按年订阅，或一次性买断
+
+- **界面语言**: 英文与简体中文
+
+- **隐私**: 不收集数据、无广告、无追踪；练习数据仅保存在本机
+
+- **内容**: HSK 3.0 1–9 级与小学同步课程；9,000+ 汉字的笔顺数据
+
+- **AI 与 MCP**: 可选 Pro 桥接，通过本地 Wi-Fi 连接 Claude Desktop、Cursor 等 MCP 客户端
+
+---
+
+## 支持与 MCP 指南 — __SITE_BASE__/zh/support.html
+
+# 支持与 MCP 指南
+
+常见问题解答、购买帮助，以及把 InkGrid 连接到 Claude Desktop、Cursor 或其他支持 MCP 的 AI 助手的完整指南。
+
+## 快速上手
+
+- 系统要求：运行 iOS / iPadOS 17.0 或更高版本的 iPhone 或 iPad。Apple Pencil 并非必需，用手指也可以临摹。无需注册或登录。
+
+- 练习：选择 HSK 或小学同步词表，观看笔顺动画，然后在方格中逐字临摹。写错的字会自动进入错题本，方便复习。
+
+- 字帖：可为任意词表或自建词表生成 A4 矢量 PDF 字帖，支持田字格、米字格与方格，可带拼音与描红引导，并可在分享面板中预览、打印或分享。
+
+# AI 与 MCP 桥接指南
+
+InkGrid 可以在你的设备上运行本地 MCP（Model Context Protocol）服务，让同一 Wi-Fi 下的 AI 助手查询汉字、创建练习词表并生成字帖。这是可选的 Pro 功能，所有数据仅在你自己的局域网内传输，不会发送到互联网或我们这里。
+
+## 准备工作
+
+- 设备上的 InkGrid 已解锁 Pro。
+
+- iPhone / iPad 与电脑连接到同一个 Wi-Fi 网络。
+
+- 电脑上已安装支持 MCP 的客户端，例如 Claude Desktop 或 Cursor。
+
+## 配对步骤
+
+1. 在 iPhone 或 iPad 上打开设置 → AI 与 MCP 桥接，开启本地 MCP 服务，并在系统弹窗中允许本地网络权限。（小学同步模式下会先弹出家长验证。）
+
+2. 保持停留在「AI 与 MCP 桥接」页面。在同一 Wi-Fi 下的 Mac 或 PC 浏览器中打开界面显示的配对地址：`http://<设备IP>:8765/setup`。配对网页仅在停留在该页面且 InkGrid 处于前台时响应。
+
+3. 在配对网页中点击复制配置 JSON，或在应用内点击复制 MCP 配置 JSON（登录同一 Apple ID 的 Mac 可通过通用剪贴板直接粘贴）。
+
+4. 将配置粘贴到客户端的 MCP 服务器设置中并重启客户端，格式如下：
+
+```
+{
+  "mcpServers": {
+    "inkgrid-ipad": {
+      "url": "http://192.168.1.24:8765/mcp",
+      "headers": {
+        "Authorization": "Bearer ig_live_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    }
+  }
+}
+```
+
+5. 向助手发出指令，例如：“在 InkGrid 里用「春 天 花 草 风 雨」创建一个叫「春天」的练习词表。”
+
+## 可用工具
+
+- `search_character_info` — 在离线数据库中查询单个汉字：拼音、部首、笔画数、繁体、常用词与英文释义。
+
+- `create_custom_list` — 从一段文字创建练习词表：自动去除标点与重复字，忽略字库中没有的字。
+
+- `generate_copybook_pdf` — 用指定汉字渲染可打印的 A4 矢量字帖 PDF（田字格、米字格或方格，可选拼音），并在应用内弹出通知以便预览、打印或分享。
+
+## 可用资源
+
+- `inkgrid://mistakes/recent` — 最近加入错题本、需要复习的汉字。
+
+- `inkgrid://decks/progress` — 每个内置词表与自建词表的已掌握 / 总字数进度。
+
+## 没有电脑？用快捷指令
+
+也可以完全在设备上使用快捷指令动作导入生字到墨格练字导入汉字，无需电脑或局域网。
+
+## 安全提示
+
+- 本地服务仅在本地 MCP 服务开关打开时监听，用完后请关闭。
+
+- 请求通过保存在系统钥匙串中的 Bearer 令牌认证。如果怀疑令牌泄露，请点击重置 API Key，并更新客户端配置。
+
+- 通信在你自己的局域网内以 HTTP 明文传输，请仅在可信网络中使用，避免在公共或共享 Wi-Fi 下开启。
+
+# 常见问题解答
+
+### 换了新设备，如何恢复 Pro 购买？
+
+登录购买时使用的同一 Apple ID，然后在设置中点击恢复购买（Pro 页面中也有该按钮）。订阅与永久买断均可恢复。
+
+### InkGrid Pro 包含哪些内容？
+
+InkGrid Pro 解锁全部 9,000+ 简体与繁体汉字、完整的 HSK 1–9 与小学同步课程、不限次数的自定义文本与句子导入、不限次数的 A4 字帖 PDF 导出（无水印），以及 AI 与 MCP 桥接。可通过按月或按年订阅，或一次性买断获得。
+
+### 如何取消订阅？
+
+订阅由 Apple 管理。请打开 App Store 应用 → 账户 → 订阅（或设备的 Apple ID 订阅设置）中取消；如需避免续期，请在当前订阅期结束前至少 24 小时取消。
+
+### InkGrid 可以离线使用吗？
+
+可以。笔顺数据、词典释义、语音朗读与字帖导出均可离线使用，只有可选的 AI 与 MCP 桥接会使用本地 Wi-Fi 网络。
+
+### 需要账号或云同步吗？
+
+不需要。InkGrid 无需账号，也不会上传任何数据；学习进度、自建词表与设置只保存在你的设备上。
+
+### 电脑打不开配对页面怎么办？
+
+请依次检查：(1) 本地 MCP 服务开关已打开；(2) 仍停留在「AI 与 MCP 桥接」页面且 InkGrid 在前台；(3) 两台设备连接同一 Wi-Fi（非访客网络，且路由器未开启 AP 隔离）；(4) 使用的是界面显示的设备 IP，而不是 `127.0.0.1`；(5) 已在 iOS 设置 → 隐私与安全性 → 本地网络中允许 InkGrid 访问。
+
+### 如何打印 A4 字帖？
+
+打开任意词表或自建词表并选择生成字帖 PDF。InkGrid 会渲染适合打印的 A4 矢量页面，可通过分享面板存储到「文件」、使用隔空打印或发送到电脑。
+
+### 如何删除我的数据？
+
+InkGrid 的所有数据都保存在本地。从设备上卸载应用即可删除练习记录、自建词表与设置；已购买的项目仍与你的 Apple ID 绑定。
+
+---
+
+## 隐私政策与使用条款 — __SITE_BASE__/zh/privacy.html
+
+# 隐私政策
+
+生效日期：2026 年 12 月 24 日 · 适用于 iOS 与 iPadOS 版 InkGrid（墨格）
+
+## 一、概述
+
+InkGrid 完全在设备本地运行。你的练习记录、自建词表与设置仅保存在本机，不会上传到任何服务器。
+
+## 二、我们收集的信息
+
+无。InkGrid 不收集、不出售、不共享任何个人信息，也不使用统计分析、广告或追踪 SDK。无需注册或登录账号。
+
+## 三、保存在你设备上的数据
+
+你的练习记录、错题本、自建词表、学习进度与应用设置保存在 iPhone 或 iPad 上应用的本地存储中，不会同步到我们的服务器；卸载应用即会从设备中删除这些数据。
+
+## 四、购买与订阅
+
+购买与订阅由 Apple 通过 App Store 处理，InkGrid 不会获取或存储你的支付信息。
+
+## 五、语音朗读
+
+语音朗读使用系统内置语音，无需联网。
+
+## 六、本地网络与 AI & MCP 桥接
+
+AI 与 MCP 桥接是一项可选的 Pro 功能，用于让同一 Wi-Fi 网络中的 AI 工具（如 Claude Desktop 或 Cursor）与 InkGrid 通信。「本地网络」权限仅用于该功能，且仅在你打开本地 MCP 服务时生效。所有请求都只在你自己的局域网内传输，绝不会发送给我们；关闭开关后服务即停止。访问令牌保存在系统钥匙串中，可随时在同一页面重置。
+
+## 七、儿童隐私
+
+InkGrid 不向任何人（包括儿童）收集个人信息，不含广告、第三方统计分析或追踪。当应用设置为小学同步模式时，购买与开启本地 MCP 服务前会先通过简单的家长验证。
+
+## 八、政策更新
+
+如本政策发生变更，更新后的版本将在本页面发布，并注明新的生效日期。
+
+## 九、联系我们
+
+如对本政策有疑问，请发送邮件至 keptclip@163.com。
+
+# 使用条款
+
+## InkGrid Pro
+
+- InkGrid Pro 提供按月或按年自动续期的订阅，也可通过一次性买断永久解锁。
+
+- 付款将在确认购买时从你的 Apple ID 账户扣款。除非在当前订阅期结束前至少 24 小时取消，否则订阅会自动续期。
+
+- 你可以在 App Store 账户设置中管理或取消订阅。购买订阅后，免费试用期未使用的部分将作废。
+
+- 永久买断会为购买时使用的 Apple ID 永久解锁全部 Pro 功能，可通过「恢复购买」找回。
+
+购买行为同时适用 Apple 的标准最终用户许可协议（Terms of Use）。
+
+笔顺数据源自 Make Me a Hanzi / hanzi-writer-data，采用 Arphic 公共许可协议；词典数据源自 CC-CEDICT，采用 CC BY-SA 4.0 许可。详情请参阅开源许可。
+
+---
+
+## 开源许可 — __SITE_BASE__/zh/licenses.html
+
+# 开源许可
+
+InkGrid 基于开放的字形数据与社区维护的词典构建，感谢所有让这些资源得以自由使用的贡献者。
+
+## Make Me a Hanzi · hanzi-writer-data
+
+9,000 多个汉字的笔画轮廓、中轴线与笔顺数据源自 Make Me a Hanzi（hanzi-writer-data），版权归 Arphic Technology Co., Ltd.（1999）及 Make Me a Hanzi 贡献者所有，采用 Arphic 公共许可协议授权。
+
+项目地址：skishore/makemeahanzi · chanind/hanzi-writer-data
+
+### Arphic Public License
+
+```
+ARPHIC PUBLIC LICENSE
+
+Copyright (C) 1999 Arphic Technology Co., Ltd.
+11Fl. No.168, Yung Chi Rd., Taipei, 110 Taiwan
+All rights reserved except as specified below.
+
+Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is forbidden.
+
+Preamble
+
+   The licenses for most software are designed to take away your freedom to share and change it. By contrast, the ARPHIC PUBLIC LICENSE specifically permits and encourages you to use this software, provided that you give the recipients all the rights that we gave you and make sure they can get the modifications of this software.
+
+Legal Terms
+
+0. Definitions:
+   Throughout this License, "Font" means the TrueType fonts "AR PL Mingti2L Big5", "AR PL KaitiM Big5" (BIG-5 character set) and "AR PL SungtiL GB", "AR PL KaitiM GB" (GB character set) which are originally distributed by Arphic, and the derivatives of those fonts created through any modification including modifying glyph, reordering glyph, converting format, changing font name, or adding/deleting some characters in/from glyph table.
+
+   "PL" means "Public License".
+
+   "Copyright Holder" means whoever is named in the copyright or copyrights for the Font.
+
+   "You" means the licensee, or person copying, redistributing or modifying the Font.
+
+   "Freely Available" means that you have the freedom to copy or modify the Font as well as redistribute copies of the Font under the same conditions you received, not price. If you wish, you can charge for this service.
+
+1. Copying & Distribution
+   You may copy and distribute verbatim copies of this Font in any medium, without restriction, provided that you retain this license file (ARPHICPL.TXT) unaltered in all copies.
+
+2. Modification
+   You may otherwise modify your copy of this Font in any way, including modifying glyph, reordering glyph, converting format, changing font name, or adding/deleting some characters in/from glyph table, and copy and distribute such modifications under the terms of Section 1 above, provided that the following conditions are met:
+
+   a) You must insert a prominent notice in each modified file stating how and when you changed that file.
+
+   b) You must make such modifications Freely Available as a whole to all third parties under the terms of this License, such as by offering access to copy the modifications from a designated place, or distributing the modifications on a medium customarily used for software interchange.
+
+   c) If the modified fonts normally reads commands interactively when run, you must cause it, when started running for such interactive use in the most ordinary way, to print or display an announcement including an appropriate copyright notice and a notice that there is no warranty (or else, saying that you provide a warranty) and that users may redistribute the Font under these conditions, and telling the user how to view a copy of this License.
+
+   These requirements apply to the modified work as a whole. If identifiable sections of that work are not derived from the Font, and can be reasonably considered independent and separate works in themselves, then this License and its terms, do not apply to those sections when you distribute them as separate works. Therefore, mere aggregation of another work not based on the Font with the Font on a volume of a storage or distribution medium does not bring the other work under the scope of this License.
+
+3. Condition Subsequent
+   You may not copy, modify, sublicense, or distribute the Font except as expressly provided under this License. Any attempt otherwise to copy, modify, sublicense or distribute the Font will automatically retroactively void your rights under this License. However, parties who have received copies or rights from you under this License will keep their licenses valid so long as such parties remain in full compliance.
+
+4. Acceptance
+   You are not required to accept this License, since you have not signed it. However, nothing else grants you permission to copy, modify, sublicense or distribute the Font. These actions are prohibited by law if you do not accept this License. Therefore, by copying, modifying, sublicensing or distributing the Font, you indicate your acceptance of this License and all its terms and conditions.
+
+5. Automatic Receipt
+   Each time you redistribute the Font, the recipient automatically receives a license from the original licensor to copy, distribute or modify the Font subject to these terms and conditions. You may not impose any further restrictions on the recipients' exercise of the rights granted herein. You are not responsible for enforcing compliance by third parties to this License.
+
+6. Contradiction
+   If, as a consequence of a court judgment or allegation of patent infringement or for any other reason (not limited to patent issues), conditions are imposed on you (whether by court order, agreement or otherwise) that contradict the conditions of this License, they do not excuse you from the conditions of this License. If you cannot distribute so as to satisfy simultaneously your obligations under this License and any other pertinent obligations, then as a consequence you may not distribute the Font at all. For example, if a patent license would not permit royalty-free redistribution of the Font by all those who receive copies directly or indirectly through you, then the only way you could satisfy both it and this License would be to refrain entirely from distribution of the Font.
+
+   If any portion of this section is held invalid or unenforceable under any particular circumstance, the balance of the section is intended to apply and the section as a whole is intended to apply in other circumstances.
+
+7. NO WARRANTY
+   BECAUSE THE FONT IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE FONT, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS OR OTHER PARTIES PROVIDE THE FONT "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE FONT IS WITH YOU. SHOULD THE FONT PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+
+8. DAMAGES WAIVER
+   UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING, IN NO EVENT WILL ANY COPYRIGHTT HOLDERS, OR OTHER PARTIES WHO MAY COPY, MODIFY OR REDISTRIBUTE THE FONT AS PERMITTED ABOVE, BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, INCIDENTAL, SPECIAL OR EXEMPLARY DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE FONT (INCLUDING BUT NOT LIMITED TO PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS INTERRUPTION), EVEN IF SUCH HOLDERS OR OTHER PARTIES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+```
+
+## CC-CEDICT
+
+英文释义源自 CC-CEDICT，采用知识共享署名-相同方式共享 4.0 国际许可协议。
+
+项目地址：cc-cedict.org · 许可协议：CC BY-SA 4.0
+
+## 课程元数据
+
+HSK 3.0 等级、字频排序、拼音与《通用规范汉字表》顺序整理自公开的 HSK 3.0 词表、Jun Da 汉字频率表与《通用规范汉字表》。

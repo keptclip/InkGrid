@@ -1,0 +1,86 @@
+# InkGrid website
+
+Zero-dependency static site for **InkGrid (墨格)**, ready for GitHub Pages. Each language has its own URL (English at the root, Simplified Chinese under `/zh/`), with canonical + `hreflang` alternates, Open Graph / Twitter cards, JSON-LD structured data, `robots.txt`, `sitemap.xml` and `llms.txt` for search and AI answer engines.
+
+## Structure
+
+| File | URL | Language |
+| --- | --- | --- |
+| `index.html` | `/` | English |
+| `privacy.html` | `/privacy.html` | English |
+| `support.html` | `/support.html` | English |
+| `licenses.html` | `/licenses.html` | English |
+| `zh/index.html` | `/zh/` | 简体中文 |
+| `zh/privacy.html` | `/zh/privacy.html` | 简体中文 |
+| `zh/support.html` | `/zh/support.html` | 简体中文 |
+| `zh/licenses.html` | `/zh/licenses.html` | 简体中文 |
+
+Shared assets live in `assets/` (`styles.css`, `app.js`, `icon.svg`, `icon-1024.png`, `og-en.png`, `og-zh.png`). No build step, no CDN, no external fonts required.
+
+### SEO / GEO files
+
+- `robots.txt` — allows all crawlers and explicitly welcomes AI search bots (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, …); points to the sitemap.
+- `sitemap.xml` — all 8 URLs with `xhtml:link` `hreflang` alternates (`en`, `zh-CN`, `x-default`).
+- `llms.txt` — concise, citable summary of the product, key facts, pages, FAQ and contact for LLMs.
+- `llms-full.txt` — plain-text copy of every page in both languages (regenerate with `python3 website/tools/build_llms_full.py`).
+- JSON-LD in each page: `SoftwareApplication` + `WebSite` + `Organization` (home), `FAQPage` + `HowTo` + `BreadcrumbList` (support), `WebPage` + `BreadcrumbList` (privacy, licenses).
+- `assets/og-en.png`, `assets/og-zh.png` — 1200×630 social preview images.
+
+## Canonical base URL (`__SITE_BASE__`)
+
+Absolute URLs in `<link rel="canonical">`, `hreflang`, Open Graph, JSON-LD, `robots.txt`, `sitemap.xml` and `llms*.txt` are written with the placeholder `__SITE_BASE__` so the same files work on any domain or sub-path.
+
+The deploy workflow replaces it automatically with the base URL reported by `actions/configure-pages` (for example `https://<user>.github.io/<repo>` or a custom domain). For a manual deploy, run before uploading:
+
+```bash
+python3 website/tools/stamp_base_url.py https://your.domain
+```
+
+The placeholder is harmless for local preview; relative links and assets work as-is.
+
+## Editing copy
+
+Both languages are separate static pages — edit the English file and the matching file under `zh/`. When you add or change facts, keep these in sync:
+
+- `llms.txt` (key facts, FAQ) and regenerate `llms-full.txt` with `python3 website/tools/build_llms_full.py`
+- the JSON-LD blocks embedded in the pages (FAQ / HowTo entries mirror the visible support page)
+- `<link rel="alternate" hreflang>` pairs if you add a new page
+
+## App Store link
+
+Open `assets/app.js` and set `APP_STORE_URL` to the live App Store URL:
+
+```js
+var APP_STORE_URL = 'https://apps.apple.com/app/idXXXXXXXXXX';
+```
+
+While it is empty, every `[data-app-store]` button shows a “Coming soon to the App Store” / “即将上架 App Store，敬请期待” toast instead of navigating.
+
+## Local preview
+
+```bash
+cd website
+python3 -m http.server 8080
+# English: http://localhost:8080/   ·   中文: http://localhost:8080/zh/
+```
+
+## Deploy to GitHub Pages
+
+1. Push the repository to GitHub.
+2. Repo → **Settings → Pages → Build and deployment → Source**: choose **GitHub Actions**.
+3. Push to `main` (touching `website/`) or run the **Deploy website to GitHub Pages** workflow manually (`.github/workflows/pages.yml`).
+4. The site is served at `https://<user>.github.io/<repo>/` (or at your custom domain). The workflow stamps the base URL before uploading, so canonical, hreflang, sitemap and JSON-LD all point to the live address.
+
+### App Store Connect URLs
+
+- Privacy Policy URL: `https://<base>/privacy.html`
+- Support URL: `https://<base>/support.html`
+- Marketing URL (optional): `https://<base>/`
+
+Chinese equivalents: `https://<base>/zh/privacy.html`, `https://<base>/zh/support.html`.
+
+### After launch
+
+- Set `APP_STORE_URL` in `assets/app.js` (and update `downloadUrl` in the JSON-LD if you want to expose it).
+- Submit `sitemap.xml` in Google Search Console and Bing Webmaster Tools; request indexing for `/` and `/zh/`.
+- A custom domain can be added via Settings → Pages → Custom domain (add a `CNAME` file to `website/`); the workflow picks up the new base URL automatically.

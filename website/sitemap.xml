@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>__SITE_BASE__/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/"/>
+  </url>
+  <url>
+    <loc>__SITE_BASE__/zh/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/"/>
+  </url>
+  <url>
+    <loc>__SITE_BASE__/support.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/support.html"/>
+  </url>
+  <url>
+    <loc>__SITE_BASE__/zh/support.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/support.html"/>
+  </url>
+  <url>
+    <loc>__SITE_BASE__/privacy.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/privacy.html"/>
+  </url>
+  <url>
+    <loc>__SITE_BASE__/zh/privacy.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/privacy.html"/>
+  </url>
+  <url>
+    <loc>__SITE_BASE__/licenses.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/licenses.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/licenses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/licenses.html"/>
+  </url>
+  <url>
+    <loc>__SITE_BASE__/zh/licenses.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/licenses.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/licenses.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/licenses.html"/>
+  </url>
+</urlset>

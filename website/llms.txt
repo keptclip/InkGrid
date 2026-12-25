@@ -1,0 +1,51 @@
+# InkGrid (墨格)
+
+> InkGrid (墨格) is a native iOS and iPadOS Chinese handwriting practice app. It teaches stroke order with animated guides, Apple Pencil and finger tracing, printable A4 copybooks (Tian Zi Ge / Mi Zi Ge), HSK 3.0 and primary-school character lists, and an optional local AI & MCP bridge for Claude Desktop, Cursor and other MCP-compatible assistants. It works offline, has no ads, requires no account and collects no personal data.
+
+Key facts:
+- Product name: InkGrid (Chinese name: 墨格, pinyin: Mò Gé)
+- Platforms: iPhone and iPad; iOS 17.0 / iPadOS 17.0 or later; built with native SwiftUI
+- Category: Education — Chinese language learning, handwriting and stroke order
+- Pricing: Free download. InkGrid Pro is available as a monthly or yearly auto-renewing subscription, or as a one-time lifetime purchase (Apple In-App Purchase). A parental gate protects purchases in Primary School Sync mode.
+- Interface languages: English and Simplified Chinese
+- Learning content: HSK 3.0 levels 1–9 and primary-school curricula; custom lists; mistake book; 9,000+ Simplified and Traditional characters with stroke outlines, medians and stroke order
+- Copybooks: printable A4 vector PDF in Tian Zi Ge (田字格), Mi Zi Ge (米字格) or blank grids, with optional Pinyin and trace guides
+- Privacy: No accounts, no analytics, no advertising, no tracking SDKs. Practice history, custom lists and settings are stored on-device only. The only network feature is the optional local MCP bridge on the user's own Wi-Fi.
+- AI integration (Pro): a local MCP server at `http://<device-ip>:8765/mcp` (Streamable HTTP / JSON-RPC 2.0, Bearer token). Tools: `search_character_info`, `create_custom_list`, `generate_copybook_pdf`. Resources: `inkgrid://mistakes/recent`, `inkgrid://decks/progress`. A Shortcuts action "Import characters to InkGrid" works without a computer.
+- Data sources: stroke data from Make Me a Hanzi / hanzi-writer-data (Arphic Public License); English definitions from CC-CEDICT (CC BY-SA 4.0); HSK 3.0 vocabulary lists, Jun Da's character frequency list and 通用规范汉字表 for curriculum metadata
+- Contact: keptclip@163.com
+
+## Pages
+
+- [Home (English)](__SITE_BASE__/): product overview, feature cards, key facts
+- [首页（中文）](__SITE_BASE__/zh/): 产品介绍、功能特性与关键信息
+- [Support & MCP Guide (English)](__SITE_BASE__/support.html): FAQ, copybook printing help and step-by-step AI & MCP Bridge pairing
+- [支持与 MCP 指南（中文）](__SITE_BASE__/zh/support.html): 常见问题与 AI 与 MCP 桥接配对步骤
+- [Privacy Policy & Terms (English)](__SITE_BASE__/privacy.html): no data collection, local network use, Pro subscription terms
+- [隐私政策与使用条款（中文）](__SITE_BASE__/zh/privacy.html): 不收集数据、本地网络使用说明与 Pro 订阅条款
+- [Open Source Licenses (English)](__SITE_BASE__/licenses.html): Arphic Public License text, CC-CEDICT attribution
+- [开源许可（中文）](__SITE_BASE__/zh/licenses.html): Arphic 公共许可协议与 CC-CEDICT 署名
+
+## Features
+
+- Animated stroke order and low-latency Apple Pencil ink for 9,000+ characters
+- Step-by-step stroke guidance, tracing and recall practice with a mistake book
+- A4 copybook PDF export with Pinyin, trace guides and three grid styles
+- HSK 3.0 levels 1–9, primary-school sync decks, custom lists and sentence importing
+- Optional local AI & MCP bridge (Pro) for Claude Desktop, Cursor and other MCP clients
+- Fully offline; no ads, no trackers, no account
+
+## FAQ
+
+- **Is InkGrid free?** It is free to download, with an optional Pro subscription (monthly or yearly) or a one-time lifetime purchase via Apple In-App Purchase.
+- **What does InkGrid Pro include?** All 9,000+ Simplified and Traditional characters, the full HSK 1–9 and Primary School curricula, unlimited custom text and sentence importing, unlimited printable A4 copybook PDFs (no watermark), and the AI & MCP Bridge.
+- **Does InkGrid work offline?** Yes — stroke data, dictionary definitions, speech playback and copybook export all work offline. Only the optional AI & MCP Bridge uses the local Wi-Fi network.
+- **Does InkGrid collect data?** No. No account, no analytics, no ads, no tracking; practice data stays on the device and is removed when the app is deleted.
+- **How do I pair an AI assistant?** Enable Settings → AI & MCP Bridge → Local MCP Server, open `http://<device-ip>:8765/setup` on a computer on the same Wi-Fi, copy the config JSON, and paste it into Claude Desktop or Cursor. Full steps: __SITE_BASE__/support.html#mcp-guide
+- **How do I restore a purchase?** Sign in with the same Apple ID and tap Restore Purchases in Settings (also available on the Pro screen).
+- **How do I cancel a subscription?** Subscriptions are managed by Apple in App Store account settings; cancel at least 24 hours before the end of the current period to avoid renewal.
+
+## Optional
+
+- [Full text of every page (English + 简体中文)](__SITE_BASE__/llms-full.txt)
+- [Sitemap](__SITE_BASE__/sitemap.xml)

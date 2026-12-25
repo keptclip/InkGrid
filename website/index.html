@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InkGrid (墨格) — Chinese Handwriting &amp; Stroke Order App</title>
+  <meta name="description" content="InkGrid (墨格) is a native iOS &amp; iPadOS app for learning Chinese handwriting: animated stroke order, Apple Pencil tracing, printable A4 copybooks, HSK 3.0 and primary-school lists, and an optional local AI &amp; MCP bridge. Offline, private, no ads.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FAF8F5">
+  <meta name="application-name" content="InkGrid">
+  <link rel="canonical" href="__SITE_BASE__/">
+  <link rel="alternate" hreflang="en" href="__SITE_BASE__/">
+  <link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/">
+  <link rel="alternate" hreflang="x-default" href="__SITE_BASE__/">
+  <link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="__SITE_BASE__/llms.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="InkGrid (墨格)">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:title" content="InkGrid (墨格) — Master Every Chinese Stroke">
+  <meta property="og:description" content="Guided stroke order animations, Apple Pencil tracing, printable A4 copybooks, and seamless AI MCP integration.">
+  <meta property="og:url" content="__SITE_BASE__/">
+  <meta property="og:image" content="__SITE_BASE__/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="InkGrid (墨格) — Chinese handwriting practice app for iPhone and iPad">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="InkGrid (墨格) — Master Every Chinese Stroke">
+  <meta name="twitter:description" content="Guided stroke order animations, Apple Pencil tracing, printable A4 copybooks, and seamless AI MCP integration.">
+  <meta name="twitter:image" content="__SITE_BASE__/assets/og-en.png">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="apple-touch-icon" href="assets/icon-1024.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "__SITE_BASE__/#website",
+      "url": "__SITE_BASE__/",
+      "name": "InkGrid",
+      "alternateName": [
+        "墨格",
+        "InkGrid 墨格"
+      ],
+      "description": "InkGrid (墨格) is a native iOS and iPadOS Chinese handwriting practice app with animated stroke order, Apple Pencil tracing, printable A4 copybooks (Tian Zi Ge and Mi Zi Ge), HSK 3.0 and primary-school character lists, and an optional local AI & MCP bridge. It works offline, has no ads, requires no account and collects no data.",
+      "inLanguage": [
+        "en",
+        "zh-CN"
+      ],
+      "publisher": {
+        "@id": "__SITE_BASE__/#publisher"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "__SITE_BASE__/#publisher",
+      "name": "InkGrid",
+      "url": "__SITE_BASE__/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "__SITE_BASE__/assets/icon-1024.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "email": "keptclip@163.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "keptclip@163.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "English",
+          "Chinese"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "__SITE_BASE__/#app",
+      "name": "InkGrid",
+      "alternateName": "墨格",
+      "url": "__SITE_BASE__/",
+      "image": "__SITE_BASE__/assets/icon-1024.png",
+      "description": "InkGrid (墨格) is a native iOS and iPadOS Chinese handwriting practice app with animated stroke order, Apple Pencil tracing, printable A4 copybooks (Tian Zi Ge and Mi Zi Ge), HSK 3.0 and primary-school character lists, and an optional local AI & MCP bridge. It works offline, has no ads, requires no account and collects no data.",
+      "applicationCategory": "EducationalApplication",
+      "applicationSubCategory": "Language Learning",
+      "operatingSystem": "iOS 17.0 or later; iPadOS 17.0 or later",
+      "softwareVersion": "1.0",
+      "inLanguage": [
+        "en",
+        "zh-CN"
+      ],
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "description": "Free download with optional InkGrid Pro auto-renewable subscription (monthly or yearly) or one-time lifetime purchase via Apple In-App Purchase."
+      },
+      "featureList": [
+        "Animated stroke order and stroke data for 9,000+ Chinese characters",
+        "Low-latency Apple Pencil and finger tracing",
+        "Printable A4 vector copybook PDFs in Tian Zi Ge, Mi Zi Ge and blank grids, with optional Pinyin",
+        "HSK 3.0 levels 1–9 and primary-school curricula, custom lists and a mistake book",
+        "Optional local AI & MCP bridge for Claude Desktop, Cursor and MCP-compatible assistants",
+        "Works offline; no ads, no trackers, no account required"
+      ],
+      "softwareHelp": {
+        "@type": "WebPage",
+        "url": "__SITE_BASE__/support.html"
+      },
+      "privacyPolicy": "__SITE_BASE__/privacy.html",
+      "publisher": {
+        "@id": "__SITE_BASE__/#publisher"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="InkGrid">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36">
+            <rect x="2" y="2" width="32" height="32" rx="6" fill="#FAF8F5" stroke="#D94E34" stroke-width="1.5"></rect>
+            <line x1="18" y1="3" x2="18" y2="33" stroke="#D94E34" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2.5 2.5"></line>
+            <line x1="3" y1="18" x2="33" y2="18" stroke="#D94E34" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2.5 2.5"></line>
+            <text x="18" y="25" text-anchor="middle" font-size="19" font-weight="700" fill="#1E1E1E" font-family="'Songti SC', 'Noto Serif SC', Georgia, serif">文</text>
+          </svg>
+        </span>
+        <span class="brand-name">InkGrid <span class="brand-cn">墨格</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#copybook">A4 Copybook</a>
+        <a href="#ai-mcp">AI &amp; MCP</a>
+        <a href="#support">Support</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="lang-toggle" href="zh/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中文</a>
+        <a href="#download" class="pill-dark" data-app-store>Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="container hero">
+      <div class="hero-copy">
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 21h-1l1-7H7.5c-.58 0-.57-.32-.38-.66.19-.34.05-.08.07-.12C8.48 10.94 10.42 7.54 13 3h1l-1 7h3.5c.49 0 .56.33.47.51l-.07.15C12.96 17.55 11 21 11 21z"></path></svg>
+          100% Native SwiftUI · Offline Ready
+          
+        </span>
+
+        <h1>
+          Master Every Chinese Stroke with Ink &amp; Precision
+          
+        </h1>
+
+        <p class="hero-sub">
+          Guided stroke order animations, Apple Pencil tracing, printable A4 copybooks, and seamless AI MCP integration.
+          
+        </p>
+
+        <div class="hero-cta">
+          <a id="download" href="#download" class="app-store-badge" data-app-store aria-label="Download on the App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.05.62-2.71 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.07-.52 2.71-1.3Z"></path>
+            </svg>
+            <span class="badge-text">
+              Download on the
+              
+              <span class="badge-big">App Store</span>
+            </span>
+          </a>
+
+          <a href="#features" class="btn-primary">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"></path></svg>
+            Watch Demo
+            
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="device-wrap">
+          <div class="device">
+            <div class="device-screen">
+              <div class="device-topbar">
+                <span class="device-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg>
+                  hàn · 汉
+                </span>
+                <span class="device-pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18M3 15h18M9 3v18M15 3v18"></path></svg>
+                  Tian Zi Ge
+                  
+                </span>
+              </div>
+
+              <div class="device-canvas">
+                <svg viewBox="0 0 260 220" role="img" aria-label="iPad displaying character 汉 in a Tian Zi Ge grid">
+                  <rect x="20" y="6" width="220" height="208" rx="12" fill="#FFFFFF" stroke="#E6E0D6" stroke-width="1.2"></rect>
+                  <g stroke="#D94E34" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="5 5">
+                    <line x1="130" y1="6" x2="130" y2="214"></line>
+                    <line x1="20" y1="110" x2="240" y2="110"></line>
+                  </g>
+                  <g fill="#D94E34">
+                    <path d="M 70 46 C 78 51, 88 59, 92 67 C 94 71, 89 75, 84 72 C 77 66, 70 57, 65 50 C 63 47, 66 44, 70 46 Z"></path>
+                    <path d="M 56 94 C 66 100, 77 107, 82 116 C 84 119, 78 124, 73 120 C 66 113, 58 104, 52 98 C 50 95, 53 92, 56 94 Z"></path>
+                    <path d="M 58 184 C 66 166, 78 146, 89 130 C 92 127, 96 129, 93 133 C 84 154, 76 174, 69 191 C 66 196, 55 190, 58 184 Z"></path>
+                  </g>
+                  <g fill="#1E1E1E">
+                    <path d="M 118 62 L 184 54 C 190 53, 195 59, 191 66 C 176 110, 146 152, 102 183 C 98 186, 94 181, 98 177 C 137 148, 164 110, 177 69 L 120 75 C 114 76, 112 63, 118 62 Z"></path>
+                    <path d="M 118 98 C 138 122, 168 156, 212 184 C 217 187, 210 195, 202 193 C 168 179, 136 141, 112 105 C 109 100, 115 95, 118 98 Z"></path>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="pencil">
+            <div class="pencil-body">
+              <div class="pencil-cap"></div>
+              <div class="pencil-grip"></div>
+              <div class="pencil-tip"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento features -->
+    <section id="features" class="container features" aria-labelledby="features-heading">
+      <div class="section-head">
+        <h2 id="features-heading">
+          Crafted for Deliberate Practice
+          
+        </h2>
+        <p>
+          Every tool you need from first stroke to printable A4 copybooks.
+          
+        </p>
+      </div>
+
+      <div class="bento">
+
+        <!-- 1. Stroke engine -->
+        <article class="card">
+          <div class="card-head">
+            <div class="card-title-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17c2.5 0 3.5-7 6.5-7 1.8 0 2 2.4 1 3.6M14 5.5c1.8-1.3 4-1 5.5.7"></path><circle cx="17.5" cy="15" r="1.6" fill="currentColor" stroke="none"></circle></svg>
+              <h3>
+                120Hz Native Stroke Engine
+                
+              </h3>
+            </div>
+            <p>
+              Zero-latency Apple Pencil ink physics with step-by-step stroke order guidance.
+              
+            </p>
+          </div>
+
+          <div class="steps-preview" aria-hidden="true">
+            <div class="step is-done"><span class="step-num">1</span><span class="step-glyph">丶</span></div>
+            <div class="step is-done"><span class="step-num">2</span><span class="step-glyph">氵</span></div>
+            <div class="step"><span class="step-num">3</span><span class="step-glyph">㇇</span></div>
+            <div class="step"><span class="step-num">4</span><span class="step-glyph">又</span></div>
+            <div class="step"><span class="step-num">5</span><span class="step-glyph">汉</span></div>
+          </div>
+        </article>
+
+        <!-- 2. A4 copybook -->
+        <article id="copybook" class="card">
+          <div class="card-head">
+            <div class="card-title-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z"></path></svg>
+              <h3>
+                Instant A4 Copybook PDFs
+                
+              </h3>
+            </div>
+            <p>
+              Export crisp vector Tian Zi Ge or Mi Zi Ge sheets with Pinyin and trace guides.
+              
+            </p>
+          </div>
+
+          <div class="sheet-preview" aria-hidden="true">
+            <div class="sheet-head">
+              <span class="sheet-title">My Practice Sheet</span>
+              <span class="sheet-meta">A4 · 300 DPI</span>
+            </div>
+            <div class="sheet-grid">
+              <div class="sheet-cell">永</div>
+              <div class="sheet-cell is-trace">永</div>
+              <div class="sheet-cell is-trace">永</div>
+              <div class="sheet-cell"></div>
+              <div class="sheet-cell"></div>
+              <div class="sheet-cell"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. AI & MCP -->
+        <article id="ai-mcp" class="card">
+          <div class="card-head">
+            <div class="card-title-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.6"></circle><circle cx="5" cy="5" r="1.8"></circle><circle cx="19" cy="5" r="1.8"></circle><circle cx="5" cy="19" r="1.8"></circle><circle cx="19" cy="19" r="1.8"></circle><path d="M10 10L6.3 6.3M14 10l3.7-3.7M10 14l-3.7 3.7M14 14l3.7 3.7"></path></svg>
+              <h3>
+                AI &amp; MCP Bridge
+                
+              </h3>
+            </div>
+            <p>
+              Pair Claude Desktop or Cursor over local Wi-Fi to generate custom lists and copybooks.
+              
+            </p>
+          </div>
+
+          <div class="mcp-preview" aria-hidden="true">
+            <span class="mcp-client">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"></path></svg>
+              Claude Desktop
+            </span>
+            <svg class="mcp-wifi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2.5 9a15 15 0 0 1 19 0M6 12.5a9.5 9.5 0 0 1 12 0M9.5 16a4.5 4.5 0 0 1 5 0"></path><circle cx="12" cy="19.3" r="1.2" fill="currentColor" stroke="none"></circle></svg>
+            <span class="mcp-host">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"></rect><path d="M11 18h2"></path></svg>
+              <code>192.168.1.24</code>
+            </span>
+          </div>
+        </article>
+
+        <!-- 4. Privacy -->
+        <article class="card">
+          <div class="card-head">
+            <div class="card-title-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+              <h3>
+                Zero Ads · 100% Private
+                
+              </h3>
+            </div>
+            <p>
+              Your practice history, custom lists, and local MCP server stay strictly on your devices.
+              
+            </p>
+          </div>
+
+          <div class="privacy-preview" aria-hidden="true">
+            <span class="privacy-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"></path></svg>
+            </span>
+            <span class="privacy-copy">
+              <span class="privacy-title">On-Device Storage</span>
+              <span class="privacy-sub">No trackers, no cloud lock-in, works offline.</span>
+            </span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- About / key facts -->
+    <section id="about" class="container about" aria-labelledby="about-heading">
+      <div class="section-head">
+        <h2 id="about-heading">About InkGrid</h2>
+        <p>InkGrid (墨格) is a native Chinese handwriting practice app for iPhone and iPad. It combines animated stroke order, Apple Pencil tracing, printable A4 copybooks and an optional local MCP bridge for AI assistants — all working offline, with no ads and no account.</p>
+      </div>
+
+      <dl class="facts">
+        <div class="fact"><dt>Platform</dt><dd>iPhone and iPad · iOS / iPadOS 17.0 or later · 100% native SwiftUI</dd></div>
+        <div class="fact"><dt>Pricing</dt><dd>Free download · Pro via monthly or yearly subscription, or a one-time lifetime purchase</dd></div>
+        <div class="fact"><dt>Languages</dt><dd>English and Simplified Chinese interface</dd></div>
+        <div class="fact"><dt>Privacy</dt><dd>No data collection, no ads, no trackers; practice data stays on your device</dd></div>
+        <div class="fact"><dt>Content</dt><dd>HSK 3.0 levels 1–9 and primary-school curricula; stroke data for 9,000+ characters</dd></div>
+        <div class="fact"><dt>AI &amp; MCP</dt><dd>Optional Pro bridge for Claude Desktop, Cursor and any MCP-compatible client over local Wi-Fi</dd></div>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer id="support" class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">
+        InkGrid (墨格) · Crafted for iOS &amp; iPadOS
+        
+      </span>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support &amp; MCP Guide</a>
+        <a href="licenses.html">Open Source Licenses</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
