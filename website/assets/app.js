@@ -1,8 +1,8 @@
 /* InkGrid website — App Store badge behaviour. */
 (function () {
-  // Set this to the live App Store URL once InkGrid is available, e.g.
-  // 'https://apps.apple.com/app/id1234567890'
-  var APP_STORE_URL = '';
+  // Live App Store listing. Apple redirects to the visitor's own storefront;
+  // InkGrid 1.0 is live in US/GB/CA/AU/JP/KR/HK/TW/SG (not mainland China yet).
+  var APP_STORE_URL = 'https://apps.apple.com/app/id6851988059';
 
   function isChinese() {
     return (document.documentElement.lang || '').toLowerCase().indexOf('zh') === 0;

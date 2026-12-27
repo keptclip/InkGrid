@@ -48,13 +48,13 @@ Both languages are separate static pages — edit the English file and the match
 
 ## App Store link
 
-Open `assets/app.js` and set `APP_STORE_URL` to the live App Store URL:
+`assets/app.js` sets `APP_STORE_URL` to the live App Store listing:
 
 ```js
-var APP_STORE_URL = 'https://apps.apple.com/app/idXXXXXXXXXX';
+var APP_STORE_URL = 'https://apps.apple.com/app/id6851988059';
 ```
 
-While it is empty, every `[data-app-store]` button shows a “Coming soon to the App Store” / “即将上架 App Store，敬请期待” toast instead of navigating.
+Apple redirects that generic link to the visitor's storefront. InkGrid 1.0 is currently live in the US, UK, Canada, Australia, Japan, Korea, Hong Kong, Taiwan and Singapore; mainland China is not live yet (the link falls back to the China storefront home there). If the link is ever cleared, every `[data-app-store]` button shows a “Coming soon to the App Store” / “即将上架 App Store，敬请期待” toast instead of navigating.
 
 ## Local preview
 
@@ -81,6 +81,6 @@ Chinese equivalents: `https://<base>/zh/privacy.html`, `https://<base>/zh/suppor
 
 ### After launch
 
-- Set `APP_STORE_URL` in `assets/app.js` (and update `downloadUrl` in the JSON-LD if you want to expose it).
+- `APP_STORE_URL` in `assets/app.js` and `installUrl` in the JSON-LD blocks are set to `https://apps.apple.com/app/id6851988059`.
 - Submit `sitemap.xml` in Google Search Console and Bing Webmaster Tools; request indexing for `/` and `/zh/`.
 - A custom domain can be added via Settings → Pages → Custom domain (add a `CNAME` file to `website/`); the workflow picks up the new base URL automatically.
