@@ -125,28 +125,18 @@ func render(_ copy: OGCopy) -> CGImage? {
     ctx.setFillColor(cgColor(0xFCE9E4))
     ctx.fillEllipse(in: CGRect(x: 760, y: 74, width: 456, height: 456))
 
-    // Brand mark: rounded square with dashed cross and 文.
+    // Brand mark: the app icon (文 in a Tian Zi Ge), from website/assets/icon-1024.png.
     let mark = CGRect(x: 78, y: 78, width: 66, height: 66)
-    let markPath = CGPath(roundedRect: mark, cornerWidth: 12, cornerHeight: 12, transform: nil)
-    ctx.addPath(markPath)
-    ctx.setFillColor(cgColor(0xFFFFFF))
-    ctx.fillPath()
-    ctx.addPath(markPath)
-    ctx.setStrokeColor(cgColor(vermilion))
-    ctx.setLineWidth(2)
-    ctx.strokePath()
-    ctx.saveGState()
-    ctx.setStrokeColor(cgColor(vermilion, 0.35))
-    ctx.setLineWidth(1.2)
-    ctx.setLineDash(phase: 0, lengths: [4, 4])
-    ctx.move(to: CGPoint(x: mark.midX, y: mark.minY + 8))
-    ctx.addLine(to: CGPoint(x: mark.midX, y: mark.maxY - 8))
-    ctx.move(to: CGPoint(x: mark.minX + 8, y: mark.midY))
-    ctx.addLine(to: CGPoint(x: mark.maxX - 8, y: mark.midY))
-    ctx.strokePath()
-    ctx.restoreGState()
-    drawText("文", font: serifFont(34, lang: "zh-Hans"), color: nsColor(ink),
-             x: mark.minX + 8, top: mark.minY + 13, width: 60, context: ctx)
+    if let icon = NSImage(contentsOf: outDir.appendingPathComponent("icon-1024.png")) {
+        ctx.saveGState()
+        ctx.addPath(CGPath(roundedRect: mark, cornerWidth: 15, cornerHeight: 15, transform: nil))
+        ctx.clip()
+        ctx.translateBy(x: mark.minX, y: mark.minY)
+        ctx.scaleBy(x: 1, y: -1)
+        ctx.interpolationQuality = .high
+        ctx.draw(icon.cgImage(forProposedRect: nil, context: nil, hints: nil)!, in: CGRect(x: 0, y: -mark.height, width: mark.width, height: mark.height))
+        ctx.restoreGState()
+    }
 
     // Wordmark.
     drawText("InkGrid", font: serifFont(44, lang: "en"), color: nsColor(ink),

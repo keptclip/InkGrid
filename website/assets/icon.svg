@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="InkGrid">
-  <rect x="2" y="2" width="32" height="32" rx="6" fill="#FAF8F5" stroke="#D94E34" stroke-width="1.5"/>
-  <line x1="18" y1="3" x2="18" y2="33" stroke="#D94E34" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2.5 2.5"/>
-  <line x1="3" y1="18" x2="33" y2="18" stroke="#D94E34" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2.5 2.5"/>
-  <text x="18" y="25" text-anchor="middle" font-size="19" font-weight="700" fill="#1E1E1E" font-family="'Noto Serif SC','Songti SC','STSong',Georgia,serif">文</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="InkGrid">
+  <rect width="1024" height="1024" rx="229" fill="#FBF8F4"/>
+  <rect x="92" y="92" width="840" height="840" rx="137" fill="none" stroke="#D94E34" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M512 92 V932 M92 512 H932" fill="none" stroke="#D94E34" stroke-opacity="0.42" stroke-width="14" stroke-dasharray="32 28" stroke-linecap="round"/>
+  <path d="M 447.85 240.76 Q 467.38 257.5 489.69 277.72 Q 502.24 288.88 515.49 287.48 Q 524.55 286.78 528.73 274.93 Q 531.52 261.68 523.16 236.58 Q 518.28 221.24 493.17 211.48 Q 433.91 192.65 422.75 199.62 Q 418.57 203.81 419.96 214.27 Q 424.14 223.33 447.85 240.76 Z" fill="#1E1E1E" stroke="#1E1E1E" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 523.16 386.49 Q 540.59 382.31 680.04 362.09 Q 689.11 362.79 696.08 353.02 Q 696.78 342.56 678.65 334.2 Q 649.36 315.37 590.79 335.59 Q 450.64 369.06 333.5 384.4 Q 311.88 386.49 289.57 390.68 Q 265.87 393.46 283.99 408.11 Q 311.19 429.03 334.89 423.45 Q 408.8 406.71 500.84 389.98 L 523.16 386.49 Z" fill="#1E1E1E" stroke="#1E1E1E" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 508.51 600.55 Q 540.59 546.17 556.62 470.86 Q 560.81 447.85 567.08 433.21 Q 571.96 424.14 564.99 416.47 Q 544.07 391.37 523.16 386.49 C 503.63 378.82 498.75 376.73 500.84 389.98 Q 500.15 392.07 500.84 395.56 Q 521.76 472.95 481.32 560.81 Q 478.53 565.69 476.44 571.96 L 463.19 596.37 Q 423.45 654.94 330.71 691.2 Q 297.24 702.35 250.53 716.3 Q 242.16 717 238.67 719.79 Q 233.79 722.57 240.76 727.46 Q 245.64 729.55 256.8 728.15 Q 336.99 723.27 396.95 696.78 Q 443.67 677.95 491.08 625.65 L 508.51 600.55 Z" fill="#FDECE8" stroke="#D94E34" stroke-opacity="0.85" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M 491.08 625.65 Q 521.06 668.19 626.35 756.04 Q 641.69 771.38 666.79 771.38 Q 742.1 770.69 802.06 760.23 Q 834.14 755.35 831.35 746.98 Q 830.65 742.1 797.88 734.43 Q 665.4 703.05 627.75 684.22 Q 581.73 662.61 508.51 600.55 L 476.44 571.96 Q 444.37 541.98 411.59 507.82 Q 382.31 477.83 355.81 477.83 Q 342.56 477.83 339.78 481.32 Q 339.08 486.2 350.23 495.27 Q 385.79 514.79 463.19 596.37 L 491.08 625.65 Z" fill="#F1EDE6" stroke="#C9C2B8" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M505.03 392.77 L342.48 597.25" fill="none" stroke="#D94E34" stroke-width="13" stroke-dasharray="16 15" stroke-linecap="round"/>
+  <path d="M300.35 650.25 L310.51 602.11 L344.95 629.49 Z" fill="#D94E34"/>
+  <circle cx="505.03" cy="392.77" r="18" fill="#D94E34"/>
 </svg>

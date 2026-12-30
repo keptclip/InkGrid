@@ -83,7 +83,7 @@ InkGrid can run a local MCP (Model Context Protocol) server on your device, so A
 
 ## Pairing Steps
 
-1. On your iPhone or iPad, open Settings → AI & MCP Bridge and turn on Local MCP Server. Allow Local Network access when iOS asks. (In Primary School Sync mode, a parental gate appears first.)
+1. On your iPhone or iPad, open Settings → AI & MCP Bridge and turn on Local MCP Server. Allow Local Network access when iOS asks. (In Primary School mode, a parental gate appears first.)
 
 2. Keep the AI & MCP Bridge screen open. On a Mac or PC connected to the same Wi-Fi, open the pairing address shown on screen in a browser: `http://<device-ip>:8765/setup`. The pairing page only responds while this screen is open and InkGrid is in the foreground.
 
@@ -184,11 +184,11 @@ None. InkGrid does not collect, sell, or share personal information and does not
 
 ## 3. Data Stored on Your Device
 
-Your practice history, mistake book, custom lists, progress, and app settings are saved in the app’s local storage on your iPhone or iPad. They are not synced to our servers, and deleting the app removes them from the device.
+Your practice history, mistake book, custom lists, progress, and app settings are saved in the app’s local storage on your device. They are not synced to our servers, and deleting the app removes them from the device.
 
 ## 4. Purchases and Subscriptions
 
-Purchases and subscriptions are processed by Apple through the App Store. InkGrid does not receive or store your payment details.
+Purchases and subscriptions are processed by the app store on your device (Apple’s App Store on iOS and iPadOS, Google Play on Android, or Huawei AppGallery on HarmonyOS). InkGrid does not receive or store your payment details.
 
 ## 5. Speech Playback
 
@@ -216,13 +216,13 @@ Questions about this policy? Contact us at keptclip@163.com.
 
 - InkGrid Pro is available as a monthly or yearly auto-renewing subscription, or as a one-time lifetime purchase.
 
-- Payment is charged to your Apple ID account at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.
+- On Apple devices, payment is charged to your Apple ID account at confirmation of purchase; on Android and HarmonyOS devices, it is charged to your Google Play or Huawei account. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.
 
-- You can manage or cancel subscriptions in your App Store account settings. Any unused portion of a free trial is forfeited when a subscription is purchased.
+- You can manage or cancel subscriptions in your store account settings. Any unused portion of a free trial is forfeited when a subscription is purchased.
 
-- The lifetime purchase unlocks all Pro features permanently for the Apple ID used to buy it, and can be restored with Restore Purchases.
+- The lifetime purchase unlocks all Pro features permanently for the store account used to buy it, and can be restored with Restore Purchases.
 
-Purchases are also governed by Apple’s Standard End User License Agreement (Terms of Use).
+On Apple devices, purchases are also governed by Apple’s Standard End User License Agreement (Terms of Use).
 
 Stroke data is derived from Make Me a Hanzi / hanzi-writer-data under the Arphic Public License; dictionary data is derived from CC-CEDICT under CC BY-SA 4.0. See Open Source Licenses for details.
 
@@ -305,7 +305,7 @@ Legal Terms
 
 ## CC-CEDICT
 
-English definitions are derived from CC-CEDICT, licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+English definitions are derived from CC-CEDICT, licensed under Creative Commons Attribution-ShareAlike 4.0 International. Adapted definitions in InkGrid are likewise shared under CC BY-SA 4.0.
 
 Project link: cc-cedict.org · License: CC BY-SA 4.0
 
@@ -360,7 +360,7 @@ InkGrid（墨格）是一款面向 iPhone 与 iPad 的原生汉字书写练习�
 
 - **隐私**: 不收集数据、无广告、无追踪；练习数据仅保存在本机
 
-- **内容**: HSK 3.0 1–9 级与小学同步课程；9,000+ 汉字的笔顺数据
+- **内容**: HSK 3.0 1–9 级与小学 1–6 年级常用字；9,000+ 汉字的笔顺数据
 
 - **AI 与 MCP**: 可选 Pro 桥接，通过本地 Wi-Fi 连接 Claude Desktop、Cursor 等 MCP 客户端
 
@@ -376,7 +376,7 @@ InkGrid（墨格）是一款面向 iPhone 与 iPad 的原生汉字书写练习�
 
 - 系统要求：运行 iOS / iPadOS 17.0 或更高版本的 iPhone 或 iPad。Apple Pencil 并非必需，用手指也可以临摹。无需注册或登录。
 
-- 练习：选择 HSK 或小学同步词表，观看笔顺动画，然后在方格中逐字临摹。写错的字会自动进入错题本，方便复习。
+- 练习：选择 HSK 或小学 1–6 年级常用字，观看笔顺动画，然后在方格中逐字临摹。写错的字会自动进入错题本，方便复习。
 
 - 字帖：可为任意词表或自建词表生成 A4 矢量 PDF 字帖，支持田字格、米字格与方格，可带拼音与描红引导，并可在分享面板中预览、打印或分享。
 
@@ -394,7 +394,7 @@ InkGrid 可以在你的设备上运行本地 MCP（Model Context Protocol）服�
 
 ## 配对步骤
 
-1. 在 iPhone 或 iPad 上打开设置 → AI 与 MCP 桥接，开启本地 MCP 服务，并在系统弹窗中允许本地网络权限。（小学同步模式下会先弹出家长验证。）
+1. 在 iPhone 或 iPad 上打开设置 → AI 与 MCP 桥接，开启本地 MCP 服务，并在系统弹窗中允许本地网络权限。（小学模式下会先弹出家长验证。）
 
 2. 保持停留在「AI 与 MCP 桥接」页面。在同一 Wi-Fi 下的 Mac 或 PC 浏览器中打开界面显示的配对地址：`http://<设备IP>:8765/setup`。配对网页仅在停留在该页面且 InkGrid 处于前台时响应。
 
@@ -451,7 +451,7 @@ InkGrid 可以在你的设备上运行本地 MCP（Model Context Protocol）服�
 
 ### InkGrid Pro 包含哪些内容？
 
-InkGrid Pro 解锁全部 9,000+ 简体与繁体汉字、完整的 HSK 1–9 与小学同步课程、不限次数的自定义文本与句子导入、不限次数的 A4 字帖 PDF 导出（无水印），以及 AI 与 MCP 桥接。可通过按月或按年订阅，或一次性买断获得。
+InkGrid Pro 解锁全部 9,000+ 简体与繁体汉字、完整的 HSK 1–9 与小学 1–6 年级常用字课程、不限次数的自定义文本与句子导入、不限次数的 A4 字帖 PDF 导出（无水印），以及 AI 与 MCP 桥接。可通过按月或按年订阅，或一次性买断获得。
 
 ### 如何取消订阅？
 
@@ -495,11 +495,11 @@ InkGrid 完全在设备本地运行。你的练习记录、自建词表与设置
 
 ## 三、保存在你设备上的数据
 
-你的练习记录、错题本、自建词表、学习进度与应用设置保存在 iPhone 或 iPad 上应用的本地存储中，不会同步到我们的服务器；卸载应用即会从设备中删除这些数据。
+你的练习记录、错题本、自建词表、学习进度与应用设置保存在设备上应用的本地存储中，不会同步到我们的服务器；卸载应用即会从设备中删除这些数据。
 
 ## 四、购买与订阅
 
-购买与订阅由 Apple 通过 App Store 处理，InkGrid 不会获取或存储你的支付信息。
+购买与订阅由设备上的应用商店处理（iOS / iPadOS 为 Apple App Store，Android 为 Google Play，鸿蒙为华为应用市场），InkGrid 不会获取或存储你的支付信息。
 
 ## 五、语音朗读
 
@@ -511,7 +511,7 @@ AI 与 MCP 桥接是一项可选的 Pro 功能，用于让同一 Wi-Fi 网络中
 
 ## 七、儿童隐私
 
-InkGrid 不向任何人（包括儿童）收集个人信息，不含广告、第三方统计分析或追踪。当应用设置为小学同步模式时，购买与开启本地 MCP 服务前会先通过简单的家长验证。
+InkGrid 不向任何人（包括儿童）收集个人信息，不含广告、第三方统计分析或追踪。当应用设置为小学模式时，购买与开启本地 MCP 服务前会先通过简单的家长验证。
 
 ## 八、政策更新
 
@@ -527,13 +527,13 @@ InkGrid 不向任何人（包括儿童）收集个人信息，不含广告、第
 
 - InkGrid Pro 提供按月或按年自动续期的订阅，也可通过一次性买断永久解锁。
 
-- 付款将在确认购买时从你的 Apple ID 账户扣款。除非在当前订阅期结束前至少 24 小时取消，否则订阅会自动续期。
+- 在 Apple 设备上，付款将在确认购买时从你的 Apple ID 账户扣款；在 Android 与鸿蒙设备上，则从你的 Google Play 或华为账户扣款。除非在当前订阅期结束前至少 24 小时取消，否则订阅会自动续期。
 
-- 你可以在 App Store 账户设置中管理或取消订阅。购买订阅后，免费试用期未使用的部分将作废。
+- 你可以在应用商店账户设置中管理或取消订阅。购买订阅后，免费试用期未使用的部分将作废。
 
-- 永久买断会为购买时使用的 Apple ID 永久解锁全部 Pro 功能，可通过「恢复购买」找回。
+- 永久买断会为购买时使用的应用商店账户永久解锁全部 Pro 功能，可通过「恢复购买」找回。
 
-购买行为同时适用 Apple 的标准最终用户许可协议（Terms of Use）。
+在 Apple 设备上，购买行为同时适用 Apple 的标准最终用户许可协议（Terms of Use）。
 
 笔顺数据源自 Make Me a Hanzi / hanzi-writer-data，采用 Arphic 公共许可协议；词典数据源自 CC-CEDICT，采用 CC BY-SA 4.0 许可。详情请参阅开源许可。
 
@@ -616,7 +616,7 @@ Legal Terms
 
 ## CC-CEDICT
 
-英文释义源自 CC-CEDICT，采用知识共享署名-相同方式共享 4.0 国际许可协议。
+英文释义源自 CC-CEDICT，采用知识共享署名-相同方式共享 4.0 国际许可协议；InkGrid 中改编后的释义同样以 CC BY-SA 4.0 提供。
 
 项目地址：cc-cedict.org · 许可协议：CC BY-SA 4.0
 
@@ -671,7 +671,7 @@ InkGrid（墨格）是一款專為 iPhone 與 iPad 打造的原生漢字書寫�
 
 - **隱私**: 不收集資料、無廣告、無追蹤；練習資料僅儲存在本機
 
-- **內容**: HSK 3.0 1–9 級與小學同步課程；9,000+ 漢字的筆順資料
+- **內容**: HSK 3.0 1–9 級與小學 1–6 年級常用字；9,000+ 漢字的筆順資料
 
 - **AI 與 MCP**: 可選 Pro 橋接，透過本機 Wi-Fi 連接 Claude Desktop、Cursor 等 MCP 用戶端
 
