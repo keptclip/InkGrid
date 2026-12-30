@@ -1,6 +1,6 @@
 # InkGrid (墨格) — Full Site Text for LLMs
 
-> Plain-text copy of every page on the InkGrid website (English and Simplified Chinese), for retrieval and citation by AI assistants and search engines. Site: __SITE_BASE__/ · Contact: keptclip@163.com · Last updated: 2026-12-24
+> Plain-text copy of every page on the InkGrid website (English, Simplified Chinese, Traditional Chinese, Japanese and Korean), for retrieval and citation by AI assistants and search engines. Site: __SITE_BASE__/ · Contact: keptclip@163.com · Last updated: 2026-12-30
 
 ---
 
@@ -45,7 +45,7 @@ InkGrid (墨格) is a native Chinese handwriting practice app for iPhone and iPa
 
 - **Pricing**: Free download · Pro via monthly or yearly subscription, or a one-time lifetime purchase
 
-- **Languages**: English and Simplified Chinese interface
+- **Languages**: English, Simplified Chinese, Traditional Chinese, Japanese and Korean interfaces
 
 - **Privacy**: No data collection, no ads, no trackers; practice data stays on your device
 
@@ -356,7 +356,7 @@ InkGrid（墨格）是一款面向 iPhone 与 iPad 的原生汉字书写练习�
 
 - **价格**: 免费下载 · Pro 提供按月或按年订阅，或一次性买断
 
-- **界面语言**: 英文与简体中文
+- **界面语言**: 英文、简体中文、繁体中文、日文、韩文
 
 - **隐私**: 不收集数据、无广告、无追踪；练习数据仅保存在本机
 
@@ -623,3 +623,156 @@ Legal Terms
 ## 课程元数据
 
 HSK 3.0 等级、字频排序、拼音与《通用规范汉字表》顺序整理自公开的 HSK 3.0 词表、Jun Da 汉字频率表与《通用规范汉字表》。
+
+---
+
+# 繁體中文
+
+---
+
+## 首頁 — __SITE_BASE__/zh-Hant/
+
+100% 原生 SwiftUI · 離線可用
+
+# 一筆一畫，寫好每一個漢字
+
+筆順動畫引導、Apple Pencil 臨摹、可列印的 A4 字帖，以及無縫的 AI MCP 整合。
+立即前往 App Store     觀看示範
+
+## 為專注練習而精心打造
+
+從第一筆到可列印的 A4 字帖，所需工具一應俱全。
+
+### 120Hz 原生筆跡引擎
+
+低延遲的 Apple Pencil 墨跡手感，搭配逐步筆順引導。
+
+### 一鍵產生 A4 字帖 PDF
+
+匯出清晰的向量田字格或米字格字帖，附拼音與描紅引導。
+
+### AI 與 MCP 橋接
+
+透過區域網路 Wi-Fi 連接 Claude Desktop 或 Cursor，產生專屬詞表與字帖。
+
+### 零廣告 · 100% 隱私
+
+練習紀錄、自建詞表與本機 MCP 服務嚴格保留在你的裝置上。
+
+## 關於 InkGrid
+
+InkGrid（墨格）是一款專為 iPhone 與 iPad 打造的原生漢字書寫練習應用程式，整合筆順動畫、Apple Pencil 臨摹、可列印的 A4 字帖與可選的本機 MCP 橋接。全部功能離線可用，無廣告、無需帳號。
+
+- **平台**: iPhone 與 iPad · iOS / iPadOS 17.0 以上 · 100% 原生 SwiftUI
+
+- **價格**: 免費下載 · Pro 提供按月或按年訂閱，或一次買斷
+
+- **介面語言**: 英文、簡體中文、繁體中文、日文、韓文
+
+- **隱私**: 不收集資料、無廣告、無追蹤；練習資料僅儲存在本機
+
+- **內容**: HSK 3.0 1–9 級與小學同步課程；9,000+ 漢字的筆順資料
+
+- **AI 與 MCP**: 可選 Pro 橋接，透過本機 Wi-Fi 連接 Claude Desktop、Cursor 等 MCP 用戶端
+
+---
+
+# 日本語
+
+---
+
+## ホーム — __SITE_BASE__/ja/
+
+100% ネイティブ SwiftUI · オフライン対応
+
+# 一画ずつ、美しく書く
+
+筆順アニメーション、Apple Pencil でのなぞり書き、印刷できる A4 練習帳、そしてシームレスな AI・MCP 連携。
+App Store から App Store     機能を見る
+
+## 本格的な練習のために丁寧に設計
+
+最初の一画から印刷できる A4 練習帳まで、必要な機能をすべて。
+
+### 120Hz ネイティブ筆跡エンジン
+
+低遅延の Apple Pencil インクと、ステップごとの筆順ガイド。
+
+### A4 練習帳 PDF をワンタップで作成
+
+ベクターの田字格・米字格を、ピンインとなぞり書きガイド付きで書き出し。
+
+### AI・MCP ブリッジ
+
+ローカル Wi-Fi で Claude Desktop や Cursor と接続し、オリジナルの単語リストと練習帳を作成。
+
+### 広告ゼロ · 100% プライベート
+
+練習履歴、カスタムリスト、ローカル MCP サーバーは、すべてお使いのデバイス内に保存されます。
+
+## InkGrid について
+
+InkGrid（墨格）は iPhone・iPad 向けのネイティブ中国語漢字練習アプリ。筆順アニメーション、Apple Pencil でのなぞり書き、印刷できる A4 練習帳、AI アシスタント向けのローカル MCP ブリッジをひとつにまとめました。すべてオフラインで動作し、広告もアカウントも不要です。
+
+- **プラットフォーム**: iPhone・iPad · iOS / iPadOS 17.0 以降 · 100% ネイティブ SwiftUI
+
+- **価格**: 無料ダウンロード · Pro は月額／年額サブスクリプションまたは一回限りの買い切り
+
+- **言語**: 英語、簡体字中国語、繁体字中国語、日本語、韓国語
+
+- **プライバシー**: データ収集なし、広告なし、トラッカーなし。練習データはデバイス内に保存
+
+- **コンテンツ**: HSK 3.0 1〜9 級と小学漢字の単語リスト。9,000 字以上の筆順データ
+
+- **AI・MCP**: Claude Desktop、Cursor などの MCP クライアントにローカル Wi-Fi で接続できる Pro 向けオプション
+
+---
+
+# 한국어
+
+---
+
+## 홈 — __SITE_BASE__/ko/
+
+100% 네이티브 SwiftUI · 오프라인 지원
+
+# 한 획 한 획 바르게
+
+필순 애니메이션 안내, Apple Pencil 따라쓰기, 인쇄용 A4 연습장, 그리고 매끄러운 AI·MCP 연동.
+App Store에서 App Store     기능 보기
+
+## 집중 연습을 위해 정성껏 설계
+
+첫 획부터 인쇄용 A4 연습장까지 필요한 모든 도구를 담았습니다.
+
+### 120Hz 네이티브 필적 엔진
+
+저지연 Apple Pencil 잉크와 단계별 필순 안내.
+
+### A4 연습장 PDF 즉시 생성
+
+병음과 따라쓰기 가이드를 포함한 벡터 田字格·米字格 시트 내보내기.
+
+### AI·MCP 브리지
+
+로컬 Wi-Fi로 Claude Desktop이나 Cursor와 연결해 나만의 단어 목록과 연습장을 만드세요.
+
+### 광고 제로 · 100% 개인정보 보호
+
+연습 기록, 사용자 목록, 로컬 MCP 서버는 모두 기기 안에만 보관됩니다.
+
+## InkGrid 소개
+
+InkGrid(墨格)는 iPhone·iPad용 네이티브 중국어 한자 쓰기 학습 앱입니다. 필순 애니메이션, Apple Pencil 따라쓰기, 인쇄용 A4 연습장, AI 어시스턴트를 위한 로컬 MCP 브리지를 하나로 모았습니다. 모든 기능이 오프라인으로 동작하며 광고와 계정이 필요 없습니다.
+
+- **플랫폼**: iPhone·iPad · iOS / iPadOS 17.0 이상 · 100% 네이티브 SwiftUI
+
+- **가격**: 무료 다운로드 · Pro는 월간/연간 구독 또는 평생 구매
+
+- **언어**: 영어, 중국어 간체, 중국어 번체, 일본어, 한국어
+
+- **개인정보**: 데이터 수집·광고·트래커 없음. 연습 데이터는 기기에만 저장
+
+- **콘텐츠**: HSK 3.0 1~9급 및 초등 한자 어휘. 9,000자 이상 필순 데이터
+
+- **AI·MCP**: Claude Desktop, Cursor 등 MCP 클라이언트를 로컬 Wi-Fi로 연결하는 Pro 옵션

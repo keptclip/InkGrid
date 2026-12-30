@@ -160,24 +160,35 @@ SECTIONS = [
     ('zh', 'support', '支持与 MCP 指南 — __SITE_BASE__/zh/support.html'),
     ('zh', 'privacy', '隐私政策与使用条款 — __SITE_BASE__/zh/privacy.html'),
     ('zh', 'licenses', '开源许可 — __SITE_BASE__/zh/licenses.html'),
+    ('zh-Hant', 'index', '首頁 — __SITE_BASE__/zh-Hant/'),
+    ('ja', 'index', 'ホーム — __SITE_BASE__/ja/'),
+    ('ko', 'index', '홈 — __SITE_BASE__/ko/'),
 ]
+
+SECTION_TITLES = {
+    'en': '# English',
+    'zh': '# 简体中文',
+    'zh-Hant': '# 繁體中文',
+    'ja': '# 日本語',
+    'ko': '# 한국어',
+}
 
 
 def main():
     parts = [
         '# InkGrid (墨格) — Full Site Text for LLMs',
         '',
-        '> Plain-text copy of every page on the InkGrid website (English and Simplified Chinese), '
+        '> Plain-text copy of every page on the InkGrid website (English, Simplified Chinese, Traditional Chinese, Japanese and Korean), '
         'for retrieval and citation by AI assistants and search engines. '
-        'Site: __SITE_BASE__/ · Contact: keptclip@163.com · Last updated: 2026-12-24',
+        'Site: __SITE_BASE__/ · Contact: keptclip@163.com · Last updated: 2026-12-30',
     ]
     current = None
     for lang, page, title in SECTIONS:
         if lang != current:
             current = lang
             parts.append('\n---\n')
-            parts.append('# English' if lang == 'en' else '# 简体中文')
-        path = os.path.join(ROOT, 'zh', page + '.html') if lang == 'zh' else os.path.join(ROOT, page + '.html')
+            parts.append(SECTION_TITLES[lang])
+        path = os.path.join(ROOT, lang, page + '.html') if lang != 'en' else os.path.join(ROOT, page + '.html')
         parts.append('\n---\n')
         parts.append('## %s\n' % title)
         parts.append(extract(path))

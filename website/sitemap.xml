@@ -3,26 +3,68 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>__SITE_BASE__/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="__SITE_BASE__/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="__SITE_BASE__/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="__SITE_BASE__/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/"/>
   </url>
   <url>
     <loc>__SITE_BASE__/zh/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="__SITE_BASE__/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="__SITE_BASE__/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="__SITE_BASE__/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/"/>
+  </url>
+  <url>
+    <loc>__SITE_BASE__/zh-Hant/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="__SITE_BASE__/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="__SITE_BASE__/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="__SITE_BASE__/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/"/>
+  </url>
+  <url>
+    <loc>__SITE_BASE__/ja/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="__SITE_BASE__/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="__SITE_BASE__/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="__SITE_BASE__/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/"/>
+  </url>
+  <url>
+    <loc>__SITE_BASE__/ko/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="__SITE_BASE__/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="__SITE_BASE__/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="__SITE_BASE__/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="__SITE_BASE__/"/>
   </url>
   <url>
     <loc>__SITE_BASE__/support.html</loc>
     <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>yearly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/support.html"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/support.html"/>
@@ -31,7 +73,7 @@
   <url>
     <loc>__SITE_BASE__/zh/support.html</loc>
     <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>yearly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="__SITE_BASE__/support.html"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/support.html"/>

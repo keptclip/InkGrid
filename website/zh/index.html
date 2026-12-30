@@ -8,15 +8,22 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#FAF8F5">
   <meta name="application-name" content="InkGrid">
+  <meta name="apple-itunes-app" content="app-id=6851988059">
   <link rel="canonical" href="__SITE_BASE__/zh/">
   <link rel="alternate" hreflang="en" href="__SITE_BASE__/">
   <link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/">
+  <link rel="alternate" hreflang="zh-Hant" href="__SITE_BASE__/zh-Hant/">
+  <link rel="alternate" hreflang="ja" href="__SITE_BASE__/ja/">
+  <link rel="alternate" hreflang="ko" href="__SITE_BASE__/ko/">
   <link rel="alternate" hreflang="x-default" href="__SITE_BASE__/">
   <link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="__SITE_BASE__/llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="InkGrid (墨格)">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:title" content="InkGrid 墨格 — 一笔一画，写好每一个汉字">
   <meta property="og:description" content="笔顺动画引导、Apple Pencil 临摹、可打印的 A4 字帖，以及无缝的 AI MCP 集成。">
   <meta property="og:url" content="__SITE_BASE__/zh/">
@@ -48,7 +55,10 @@
       "description": "InkGrid（墨格）是一款面向 iPhone 与 iPad 的原生汉字书写练习应用，提供笔顺动画、Apple Pencil 临摹、可打印的 A4 字帖（田字格与米字格）、HSK 3.0 与小学同步词表，以及可选的本地 AI 与 MCP 桥接。离线可用、无广告、无需账号、不收集数据。",
       "inLanguage": [
         "en",
-        "zh-CN"
+        "zh-CN",
+        "zh-Hant",
+        "ja",
+        "ko"
       ],
       "publisher": {
         "@id": "__SITE_BASE__/#publisher"
@@ -72,7 +82,10 @@
         "contactType": "customer support",
         "availableLanguage": [
           "English",
-          "Chinese"
+          "Chinese",
+          "Traditional Chinese",
+          "Japanese",
+          "Korean"
         ]
       }
     },
@@ -87,10 +100,13 @@
       "applicationCategory": "EducationalApplication",
       "applicationSubCategory": "Language Learning",
       "operatingSystem": "iOS 17.0 or later; iPadOS 17.0 or later",
-      "softwareVersion": "1.0",
+      "softwareVersion": "1.0.1",
       "inLanguage": [
         "en",
-        "zh-CN"
+        "zh-CN",
+        "zh-Hant",
+        "ja",
+        "ko"
       ],
       "isAccessibleForFree": true,
       "offers": {
@@ -146,7 +162,16 @@
       </nav>
 
       <div class="header-actions">
-        <a class="lang-toggle" href="../" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+        <details class="lang-menu">
+          <summary class="lang-toggle" aria-label="Language">简体中文</summary>
+          <div class="lang-menu-list">
+            <a href="../" hreflang="en" lang="en">English</a>
+            <a href="../zh/" hreflang="zh-CN" lang="zh-CN" aria-current="true">简体中文</a>
+            <a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+            <a href="../ja/" hreflang="ja" lang="ja">日本語</a>
+            <a href="../ko/" hreflang="ko" lang="ko">한국어</a>
+          </div>
+        </details>
         <a href="#download" class="pill-dark" data-app-store>下载</a>
       </div>
     </div>
@@ -382,7 +407,7 @@
       <dl class="facts">
         <div class="fact"><dt>平台</dt><dd>iPhone 与 iPad · iOS / iPadOS 17.0 及以上 · 100% 原生 SwiftUI</dd></div>
         <div class="fact"><dt>价格</dt><dd>免费下载 · Pro 提供按月或按年订阅，或一次性买断</dd></div>
-        <div class="fact"><dt>界面语言</dt><dd>英文与简体中文</dd></div>
+        <div class="fact"><dt>界面语言</dt><dd>英文、简体中文、繁体中文、日文、韩文</dd></div>
         <div class="fact"><dt>隐私</dt><dd>不收集数据、无广告、无追踪；练习数据仅保存在本机</dd></div>
         <div class="fact"><dt>内容</dt><dd>HSK 3.0 1–9 级与小学同步课程；9,000+ 汉字的笔顺数据</dd></div>
         <div class="fact"><dt>AI 与 MCP</dt><dd>可选 Pro 桥接，通过本地 Wi-Fi 连接 Claude Desktop、Cursor 等 MCP 客户端</dd></div>

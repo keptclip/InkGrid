@@ -8,15 +8,22 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#FAF8F5">
   <meta name="application-name" content="InkGrid">
+  <meta name="apple-itunes-app" content="app-id=6851988059">
   <link rel="canonical" href="__SITE_BASE__/">
   <link rel="alternate" hreflang="en" href="__SITE_BASE__/">
   <link rel="alternate" hreflang="zh-CN" href="__SITE_BASE__/zh/">
+  <link rel="alternate" hreflang="zh-Hant" href="__SITE_BASE__/zh-Hant/">
+  <link rel="alternate" hreflang="ja" href="__SITE_BASE__/ja/">
+  <link rel="alternate" hreflang="ko" href="__SITE_BASE__/ko/">
   <link rel="alternate" hreflang="x-default" href="__SITE_BASE__/">
   <link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="__SITE_BASE__/llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="InkGrid (墨格)">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:title" content="InkGrid (墨格) — Master Every Chinese Stroke">
   <meta property="og:description" content="Guided stroke order animations, Apple Pencil tracing, printable A4 copybooks, and seamless AI MCP integration.">
   <meta property="og:url" content="__SITE_BASE__/">
@@ -48,7 +55,10 @@
       "description": "InkGrid (墨格) is a native iOS and iPadOS Chinese handwriting practice app with animated stroke order, Apple Pencil tracing, printable A4 copybooks (Tian Zi Ge and Mi Zi Ge), HSK 3.0 and primary-school character lists, and an optional local AI & MCP bridge. It works offline, has no ads, requires no account and collects no data.",
       "inLanguage": [
         "en",
-        "zh-CN"
+        "zh-CN",
+        "zh-Hant",
+        "ja",
+        "ko"
       ],
       "publisher": {
         "@id": "__SITE_BASE__/#publisher"
@@ -72,7 +82,10 @@
         "contactType": "customer support",
         "availableLanguage": [
           "English",
-          "Chinese"
+          "Chinese",
+          "Traditional Chinese",
+          "Japanese",
+          "Korean"
         ]
       }
     },
@@ -87,10 +100,13 @@
       "applicationCategory": "EducationalApplication",
       "applicationSubCategory": "Language Learning",
       "operatingSystem": "iOS 17.0 or later; iPadOS 17.0 or later",
-      "softwareVersion": "1.0",
+      "softwareVersion": "1.0.1",
       "inLanguage": [
         "en",
-        "zh-CN"
+        "zh-CN",
+        "zh-Hant",
+        "ja",
+        "ko"
       ],
       "isAccessibleForFree": true,
       "offers": {
@@ -146,7 +162,16 @@
       </nav>
 
       <div class="header-actions">
-        <a class="lang-toggle" href="zh/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中文</a>
+        <details class="lang-menu">
+          <summary class="lang-toggle" aria-label="Language">English</summary>
+          <div class="lang-menu-list">
+            <a href="./" hreflang="en" lang="en" aria-current="true">English</a>
+            <a href="zh/" hreflang="zh-CN" lang="zh-CN">简体中文</a>
+            <a href="zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+            <a href="ja/" hreflang="ja" lang="ja">日本語</a>
+            <a href="ko/" hreflang="ko" lang="ko">한국어</a>
+          </div>
+        </details>
         <a href="#download" class="pill-dark" data-app-store>Download</a>
       </div>
     </div>
@@ -382,7 +407,7 @@
       <dl class="facts">
         <div class="fact"><dt>Platform</dt><dd>iPhone and iPad · iOS / iPadOS 17.0 or later · 100% native SwiftUI</dd></div>
         <div class="fact"><dt>Pricing</dt><dd>Free download · Pro via monthly or yearly subscription, or a one-time lifetime purchase</dd></div>
-        <div class="fact"><dt>Languages</dt><dd>English and Simplified Chinese interface</dd></div>
+        <div class="fact"><dt>Languages</dt><dd>English, Simplified Chinese, Traditional Chinese, Japanese and Korean interfaces</dd></div>
         <div class="fact"><dt>Privacy</dt><dd>No data collection, no ads, no trackers; practice data stays on your device</dd></div>
         <div class="fact"><dt>Content</dt><dd>HSK 3.0 levels 1–9 and primary-school curricula; stroke data for 9,000+ characters</dd></div>
         <div class="fact"><dt>AI &amp; MCP</dt><dd>Optional Pro bridge for Claude Desktop, Cursor and any MCP-compatible client over local Wi-Fi</dd></div>
